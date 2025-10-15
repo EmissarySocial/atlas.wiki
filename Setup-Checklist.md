@@ -13,8 +13,8 @@ Here's how to set up Atlas on your own machine:
 
 ## 3. Configure Atlas
 
-### Set up Geolocation
+### 3.1 Set up Geolocation
 
-### Set up User Signups
+### 3.2 Set up User Signups
 
-### Add custom pages
+### 3.3 Add custom pages
