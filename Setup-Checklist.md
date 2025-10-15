@@ -1,6 +1,4 @@
-Atlas works a little differently from other Fediverse apps.  It's just a small set of HTML files that you install on an Emissary server, then configure to fit your organization.
-
-Here's how to set up Atlas on your own machine:
+Atlas works a little differently from other Fediverse apps.  On its own, Atlas is a just small set of HTML and JSON files; there's very little "code" that makes this app run.  Instead, all of the code is compiled into [Emissary](https://github.com/EmissarySocial/emissary).  So here's how to set up Atlas on your own machine:
 
 1. [Install Emissary](#1_install_emissary)
 2. [Install Atlas](#2_install_atlas)
@@ -8,6 +6,9 @@ Here's how to set up Atlas on your own machine:
 
 
 ## 1. Install Emissary
+Emissary is pretty simple to install: it only requires [MongoDB](https://mongodb.org) (to store information), [FFmpeg](https://ffmpeg.org) (for processing images,audio, and video), and a connection to an SMTP server (to send welcome emails).  Everything else is compiled into a Go executable.
+
+The Emissary website has a [complete guide to installing Emissary](https://emissary.dev/installation) including using a [Docker container](https://emissary.dev/docker) if that's what you're into.
 
 ## 2. Install Atlas
 
