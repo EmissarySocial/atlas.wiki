@@ -6,11 +6,12 @@ Atlas works a little differently from other Fediverse apps.  On its own, Atlas i
 
 
 ## 1. Install Emissary
-Emissary is pretty simple to install: it only requires [MongoDB](https://mongodb.org) (to store information), [FFmpeg](https://ffmpeg.org) (for processing images,audio, and video), and a connection to an SMTP server (to send welcome emails).  Everything else is compiled into a Go executable.
+Emissary is very simple to install and run: it only requires [MongoDB](https://mongodb.org) (to store information), [FFmpeg](https://ffmpeg.org) (for processing images,audio, and video), and a connection to an SMTP server (to send welcome emails).  Everything else is compiled into a Go executable.
 
 The Emissary website has a [complete guide to installing Emissary](https://emissary.dev/installation) including using a [Docker container](https://emissary.dev/docker) if that's what you're into.
 
 ## 2. Install Atlas
+To install Atlas on Emissary, run Emissary in setup mode `$go run server.go --setup` to open the server setup console.  
 
 ## 3. Configure Atlas
 
