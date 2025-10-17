@@ -11,7 +11,21 @@ Emissary is very simple to install and run: it only requires [MongoDB](https://m
 The Emissary website has a [complete guide to installing Emissary](https://emissary.dev/installation) including using a [Docker container](https://emissary.dev/docker) if that's what you're into.
 
 ## 2. Install Atlas
-To install Atlas on Emissary, run Emissary in setup mode `$go run server.go --setup` to open the server setup console.  
+
+To install Atlas on Emissary, run Emissary in setup mode `$go run server.go --setup` to open the server setup console.
+The setup console should open automatically in a browser window on your machine. Click "Server Settings" in the top navigation bar, then choose the "Packages" tab.  You should see a list of packages (and their locations) that are installed on this Emissary server.
+
+### 2.1 Installing from Github
+
+You can install the most recent version of Atlas directly from Github.  To do this, click "Add a Row", choose "GIT" as the Adapter type, then enter the following for the location: `https://github.com/EmissarySocial/atlas.git`
+
+On startup, Emissary will load the latest copy of Atlas from the central repository on Github.  This option keeps your Atlas installation fully up-to-date, but it could lead to errors if future versions of Atlas require a newer version of Emissary than you have installed.  
+
+### 2.2 Installing from local filesystem
+
+For production systems, a safer option is to install Atlas from your local filesystem.  To do this, download the Atlas source files from Github.  You can download a ZIP archive, or use Git itself to check out the package directly.  Then add Atlas to your Emissary server using the "FILE" adapter, and enter the location of the folder where you saved the Atlas files.
+
+
 
 ## 3. Configure Atlas
 
