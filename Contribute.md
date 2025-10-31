@@ -18,3 +18,6 @@ If you run a hosting company, we would love to help pair you with communities lo
 ## Soon: Translators
 If you speak multiple languages, you'll soon be able to help us translate Atlas into many languages.  This area still depends on some improvements to Emissary's infrastructure, so we're not ready for this help just yet.  But please reach out to let us know you're ready when we are.  To start, we'd love to translate Atlas into Spanish, French, and Portuguese.
 
+## [Sponsor Emissary](https://github.com/sponsors/EmissarySocial)
+If you'd like to help, but can't spare the time, your sponsorship will help us to bring in others who can.  All donations will go directly to this project.
+
