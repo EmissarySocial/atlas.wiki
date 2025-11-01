@@ -30,13 +30,13 @@ For production systems, a safer option is to install Atlas from your local files
 
 ### 3.1 Select the Atlas Theme
 
-Atlas works best using the "Atlas Mobile" theme that is included in the Atlas package.  You should have the opportunity to choose a theme when you first create your website.  You can also change the website theme by going to `Server Settings` > `General` and clicking "Select a Theme" button.
+Atlas works best using the "Atlas Mobile" theme that is included in the Atlas package.  You should have the opportunity to choose a theme when you first create your website.  To change the website theme after the initial setup, go to `Server Settings` > `General` and click the `Select a Theme` button.
 
 ### 3.2 Configure User Signups
 
-When you set up your website, you can choose if you want to allow open signups from anyone on the Internet, or if you want to limit your user base to only people that you know.  Wile you're still in the "Server Settings" section, click "People" then click the "Edit" button in the "New User Signups" box near the top of the screen.
+When you set up your website, you can choose if you want to allow open signups from anyone on the Internet, or if you want to limit your user base to only people that you know.  Go to the `Server Settings` > `People` page then click the "Edit" button in the "New User Signups" box near the top of the screen.
 
-If you choose **Free Registration** you'll get a box where you can set up a registration form for new users.  Make sure that you go to the `Rules` tab and set the `Outbox` value to "Atlas Outbox".  This will use the Atlas profile page for all new users who sign up in the system.
+If you choose **Free Registration** you'll get a box where you can set up a registration form for new users.  While you're on this pop-up, go to the `Rules` tab and set the `Outbox` value to "Atlas Outbox".  This will use the Atlas profile page for all new users who sign up in the system.
 
 If you do not allow open registrations, then you'll need to invite people to this server individually. You can do this from the `System Settings` > `People` page by clicking the "Invite a Person" button near the top left of the screen.  When you set up new users, make sure to set their "Outbox" value to "Atlas Outbox" so that their profiles will work correctly with the Atlas theme.
 
