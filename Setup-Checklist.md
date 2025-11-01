@@ -58,11 +58,4 @@ When visitors enter a new Placemark, they must enter a location to tag to their 
 In some situations, visitors may need to locate a single address on the map. You'll need to configure a provider for single-address lookups as well.  Note, that several providers on this list overlap with the list of Geo-Search providers.  If you are using the same provider for each type of geographic search, you must still configure each of these services separately.
 
 
-#### Free Options for Local Communities
-If you are building a website for a local community, or if you expect all of your maps to be centered around the same general area, then you can configure your mapping system to always start at a fixed point.  To do this, choose the "Static Geocoder" and enter the latitude/longitue coordinates that you want to use.
-
-#### Paid Options for Geographically Distributed Communities
-
-This page lists all of the external services that Emissary supports, including several geolocation services that work with IP addresses. Each of these providers has a generous "free" tier that should support small websites. If you are operating a large website, you will need to purchase a paid plan from one of these providers.
-
 ### 3.4 Add custom pages
