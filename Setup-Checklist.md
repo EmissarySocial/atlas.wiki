@@ -3,6 +3,7 @@ Atlas works a little differently from other Fediverse apps.  On its own, Atlas i
 1. [Install Emissary](#1_install_emissary)
 2. [Install Atlas](#2_install_atlas)
 3. [Configure Atlas](#3_configure_atlas)
+4. [Connect Federated Search](#4_configure_federated_search)
 
 
 ## 1. Install Emissary
@@ -70,3 +71,14 @@ In some situations, visitors may need to locate a single address on the map. You
 ### 3.4 Add custom pages
 
 By default, the Atlas theme installs two pages into your website: the `Home` page uses an Atlas search map, and an `About` page is a brief description of the project.  You are free to edit the contents of the "About" page, or to add additional informational pages to the website as needed.  To do this, go to `Server Settings` > `Navigation` and click the `Add an Item` link.  You'll get a list of different pages you can add to the top-level navigation.  We recommend using any of the "Article" flavors, including WYSIWYG, Markdown, or HTML.
+
+
+## 4. Configure Federated Search
+
+Your Atlas website is up and running, and your users can set up profiles and start posting Placemarks of their own.  Their posts will show up on the home page.  If you are a part of a community of websites, you can use Emissary's "Federated Search" feature to include search results from other community websites as well.  This feature works very similarly to ActivityPub relays, if you're familiar with those.
+
+To subscribe to search results from other websites, go to `Server Settings` > `Search` > `Sources` and enter the Actor URL that you wish to follow.
+
+Similarly, you can go to `Server Settings` > `Search` > `Followers` to see other servers that are following the search results from your server.
+
+Search results are shared between other servers with as little delay as possible, though many varying network conditions may make this slower than a real time stream.
