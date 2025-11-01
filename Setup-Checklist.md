@@ -10,6 +10,7 @@ Emissary is very simple to install and run: it only requires [MongoDB](https://m
 
 The Emissary website has a [complete guide to installing Emissary](https://emissary.dev/installation) (with walkthrough videos) including using a [Docker container](https://emissary.dev/docker) if that's what you're into.
 
+
 ## 2. Install Atlas
 
 To install Atlas on Emissary, run Emissary in setup mode `$go run server.go --setup` to open the server setup console.
@@ -38,7 +39,7 @@ When you set up your website, you can choose if you want to allow open signups f
 
 If you choose **Free Registration** you'll get a box where you can set up a registration form for new users.  While you're on this pop-up, go to the `Rules` tab and set the `Outbox` value to "Atlas Outbox".  This will use the Atlas profile page for all new users who sign up in the system.
 
-If you do not allow open registrations, then you'll need to invite people to this server individually. You can do this from the `System Settings` > `People` page by clicking the "Invite a Person" button near the top left of the screen.  When you set up new users, make sure to set their "Outbox" value to "Atlas Outbox" so that their profiles will work correctly with the Atlas theme.
+If you do not allow open registrations, then you'll need to invite people to this server individually. You can do this from the `System Settings` > `People` page by clicking the "Invite a Person" button near the top left of the screen.  When you set up new users, make sure to set their `Outbox` value to "Atlas Outbox" so that their profiles will work correctly with the Atlas theme.
 
 ### 3.3 Set up Geolocation APIs
 Atlas uses three separate geolocation APIs to display maps to your website visitors. Each API type supports several provider options. You'll need to select exactly one geocoding provider in each of these categories: Geocode by IP Address, Geocode by Physical Location, and Geo-Search.
@@ -67,3 +68,5 @@ In some situations, visitors may need to locate a single address on the map. You
 
 
 ### 3.4 Add custom pages
+
+By default, the Atlas theme installs two pages into your website: the `Home` page uses an Atlas search map, and an `About` page is a brief description of the project.  You are free to edit the contents of the "About" page, or to add additional informational pages to the website as needed.  To do this, go to `Server Settings` > `Navigation` and click the `Add an Item` link.  You'll get a list of different pages you can add to the top-level navigation.  We recommend using any of the "Article" flavors, including WYSIWYG, Markdown, or HTML.
