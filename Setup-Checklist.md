@@ -15,16 +15,15 @@ The Emissary website has a [complete guide to installing Emissary](https://emiss
 To install Atlas on Emissary, run Emissary in setup mode `$go run server.go --setup` to open the server setup console.
 The setup console should open automatically in a browser window on your machine. Click "Server Settings" in the top navigation bar, then choose the "Packages" tab.  You should see a list of packages (and their locations) that are installed on this Emissary server.
 
-### 2.1 Installing from Github
+### 2.1 Installing Atlas from Github
 
 You can install the most recent version of Atlas directly from Github.  To do this, click "Add a Row", choose "GIT" as the Adapter type, then enter the following for the location: `https://github.com/EmissarySocial/atlas.git`
 
 On startup, Emissary will load the latest copy of Atlas from the central repository on Github.  This option keeps your Atlas installation fully up-to-date, but it could lead to errors if future versions of Atlas require a newer version of Emissary than you have installed.  
 
-### 2.2 Installing from local filesystem
+### 2.2 Installing Atlas from your local filesystem
 
 For production systems, a safer option is to install Atlas from your local filesystem.  To do this, download the Atlas source files from Github.  You can download a ZIP archive, or use Git itself to check out the package directly.  Then add Atlas to your Emissary server using the "FILE" adapter, and enter the location of the folder where you saved the Atlas files.
-
 
 
 ## 3. Configure Atlas
@@ -33,13 +32,31 @@ For production systems, a safer option is to install Atlas from your local files
 
 ### 3.2 Configure User Signups
 
-### 3.3 Set up Geolocation
-In order to display the initial map area, Atlas looks up the user's approximate location via their IP address. (Users can opt-in to sharing their precise location, but that is a separate UI detail).  To do this, you'll need to connect to one of the supported IP geolocation services.
+### 3.3 Set up Geolocation APIs
+Atlas uses three separate geolocation APIs to display maps to your website visitors. Each API type supports several provider options. You'll need to select exactly one geocoding provider in each of these categories: Geocode by IP Address, Geocode by Physical Location, and Geo-Search.
 
 To configure geolocation services:
 1. Click on your avatar image at the bottom of the screen
 2. Click on "Server Settings" in the pop-up menu
 3. Click on "External" then "OAuth Services" near the top of the screen
+
+#### 3.3.1 Geocode by IP Address
+In order to display the initial map area, Atlas looks up the user's approximate location via their IP address. (Users can opt-in to sharing their precise location, but that is a separate UI detail).
+
+If your service is centered around a fixed point, such as a metro area, then you can set a static starting point for the search map by using the "Static Geocode" provider.  This will let you enter the static latitude/longitude for your community, and will not do any other analysis of your users' IP address locations.
+
+For other uses, you can choose any of the IP Geocoding services.
+
+NOTE: IP Address locations are approximate, and can be easily forged.  For instance, visitors using a VPN will see the maps centered around the location of their VPN provider, and not their actual location.  Similarly, visitors using mobile devices will often see maps around the location for their wireless carrier, and not their actual location.
+
+#### 3.3.2 Geo-Search
+
+When visitors enter a new Placemark, they must enter a location to tag to their record using an autocomplete address box.  This address autocomplete is performed by a geographic search engine.  There are several geo-search providers to choose from, including some that also provide other geocoding services as well.
+
+#### 3.3.3 Geocode by Physical Location
+
+In some situations, visitors may need to locate a single address on the map. You'll need to configure a provider for single-address lookups as well.  Note, that several providers on this list overlap with the list of Geo-Search providers.  If you are using the same provider for each type of geographic search, you must still configure each of these services separately.
+
 
 #### Free Options for Local Communities
 If you are building a website for a local community, or if you expect all of your maps to be centered around the same general area, then you can configure your mapping system to always start at a fixed point.  To do this, choose the "Static Geocoder" and enter the latitude/longitue coordinates that you want to use.
