@@ -9,4 +9,4 @@ There are many ways to contribute to this project.  All are welcome!
 
 
 ### Technology Stack
-Atlas is built on [Emissary](https://emissary.dev), and must be installed on top of an Emissary server to run. Emissary handles all of the complicated work (ActivityPub, geocoding, media transcoding, etc) and Atlas makes it look pretty on a map.
+Atlas is built on [Emissary](https://emissary.dev), which handles all of the complicated work (ActivityPub, geocoding, media transcoding, etc) while the Atlas theme templates make posts look pretty on a map.  [Federation behavior](https://github.com/EmissarySocial/emissary/blob/main/FEDERATION.md), along with many other features is shared with Emissary.
